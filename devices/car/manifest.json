@@ -2,15 +2,15 @@
   "Central": {
     "latest": "1.0.1",
     "url": "https://MarvinM7.github.io/firmware_updates/devices/car/central/1.0.0.bin",
-    "sha256": "2cde90635f8bcab65f85588219fdf3216205ff1df579523fb1f3f55b2d47238f",
-    "size": 1246256,
+    "sha256": "f6c494796e4696802a62d1666b264d3613b353f5a282209b6b5466766f46bdb5",
+    "size": 1260160,
     "notes": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
   },
   "Lâmpada": {
     "latest": "1.0.0",
     "url": "https://MarvinM7.github.io/firmware_updates/devices/car/lamp/1.0.0.bin",
-    "sha256": "604b1511f4034ea35a3dd389a410086e13ed44acdc60c85dc183e574bf784717",
-    "size": 1260080,
+    "sha256": "17970b1fdc95815f2ebff8673e4a5a1bc90c9cf25bd99cb0810668d887a68be2",
+    "size": 1246336,
     "notes": "Primeira versão"
   }
 }
